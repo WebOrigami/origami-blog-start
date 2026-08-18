@@ -3,12 +3,12 @@
   "version": "0.0.1",
   "type": "module",
   "dependencies": {
-    "@weborigami/origami": "0.6.10"
+    "@weborigami/origami": "0.7.0"
   },
   "license": "MIT",
   "scripts": {
     "build": "ori copy src/site.ori, clear files:build",
     "docs": "ori 'svg docs/diagram.ori, { createLinks: false }' > docs/site.svg",
-    "start": "ori serve watch src, =debug src/site.ori"
+    "start": "ori debug2 src/site.ori"
   }
 }
