@@ -7,7 +7,7 @@
   },
   "license": "MIT",
   "scripts": {
-    "build": "ori copy src/site.ori, clear files:build",
+    "build": "ori copy src/site.ori, clear build/",
     "docs": "ori 'svg docs/diagram.ori, { createLinks: false }' > docs/site.svg",
     "start": "ori debug2 src/site.ori"
   }
